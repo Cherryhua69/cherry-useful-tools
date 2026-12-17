@@ -17,23 +17,9 @@ English: A personal collection of agent rules, reusable skills and copy-paste pr
 - [维护与贡献](#维护与贡献)
 - [许可](#许可)
 
-## 快速开始
-
-先决定你想要哪种生效方式，再只取对应的那一类：
-
-| 我想要 | 做法 | 生效时机 |
-|---|---|---|
-| 规则每次会话都在 | 把 `coding-agents/codex/AGENTS.md` 合并进全局 `AGENTS.md`（通常是 `~/.codex/AGENTS.md`） | 常驻 |
-| 规则按需触发 | 把 `skills/<名称>/` 整个目录复制到 Agent 的技能搜索路径，或直接把 `SKILL.md` 的路径告诉 Agent | 由 `description` 命中时加载，一次只加载一个 |
-| 只想临时用一次 | 打开 `prompts/` 下对应文件，整段复制进对话 | 由你决定 |
-
-验证是否生效：全局约定可以问 Agent"你现在的协作规则有哪些"；技能可以问"什么情况下你会用 `<技能名>`"，它应当复述 `description` 里的触发条件。
-
-技能只提供方法与流程，**不打包依赖**，用到什么外部能力见[内容一览](#内容一览)的依赖列。
-
 ## 内容一览
 
-### 全局约定
+### 多种Coding-Agents全局规则约束
 
 | 文件 | 内容 |
 |---|---|
